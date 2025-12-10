@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Создать проект — St.Ups</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <div class="logo-img">S</div>
+        <span>St.Ups</span>
+      </a>
+      <div class="nav-links">
+        <a href="competitions.html">Конкурсы</a>
+        <a href="ai-mentor.html">AI Mentor</a>
+        <a href="dashboard.html">Личный кабинет</a>
+        <a href="projects.html">Проекты</a>
+      </div>
+      <a href="projects.html" class="btn btn-ghost">← Назад к проектам</a>
+    </div>
+  </nav>
+
+  <section class="section mentor-container">
+    <h1>Создание проекта</h1>
+    <p style="color: var(--text-muted); margin-bottom: 32px;">Заполните информацию о вашем проекте. Вы сможете использовать его для подачи на конкурсы.</p>
+
+    <div class="mentor-box">
+      <label style="display: block; margin-bottom: 8px; font-weight: 600;">Название проекта</label>
+      <input type="text" class="filter-input" style="width: 100%; margin-bottom: 24px;" placeholder="Введите название проекта">
+
+      <label style="display: block; margin-bottom: 8px; font-weight: 600;">Описание</label>
+      <textarea class="mentor-textarea" style="min-height: 150px; margin-bottom: 24px;" placeholder="Опишите ваш проект, его цели и ценность"></textarea>
+
+      <label style="display: block; margin-bottom: 8px; font-weight: 600;">Цель проекта</label>
+      <textarea class="mentor-textarea" style="min-height: 120px; margin-bottom: 24px;" placeholder="Какую проблему решает ваш проект?"></textarea>
+
+      <label style="display: block; margin-bottom: 8px; font-weight: 600;">Файлы (презентация, документы)</label>
+      <input type="file" multiple style="margin-bottom: 32px; color: var(--text-muted);">
+
+      <div style="display: flex; gap: 12px;">
+        <button class="btn btn-primary" onclick="createProject()">Создать проект</button>
+        <a href="projects.html" class="btn btn-ghost" style="text-decoration: none;">Отмена</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div style="max-width: 1400px; margin: 0 auto; padding: 0 2rem;">
+      <div style="text-align: center;">© St.Ups 2025</div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

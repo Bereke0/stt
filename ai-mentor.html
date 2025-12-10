@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Mentor — St.Ups</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <div class="logo-img">S</div>
+        <span>St.Ups</span>
+      </a>
+      <div class="nav-links">
+        <a href="competitions.html">Конкурсы</a>
+        <a href="ai-mentor.html" class="active">AI Mentor</a>
+        <a href="dashboard.html">Личный кабинет</a>
+        <a href="projects.html">Проекты</a>
+      </div>
+      <a href="create-project.html" class="btn btn-primary">Создать проект</a>
+    </div>
+  </nav>
+
+  <section class="section mentor-container">
+    <h1>AI Mentor</h1>
+    <p style="color: var(--text-muted); margin-bottom: 32px;">Улучшите описание вашего проекта с помощью искусственного интеллекта. Получите рекомендации по структуре, языку и презентации.</p>
+
+    <div class="mentor-box">
+      <label style="display: block; margin-bottom: 12px; font-weight: 600;">Введите текст проекта</label>
+      <textarea id="mentor-input" class="mentor-textarea" placeholder="Вставьте описание вашего проекта, презентацию или любой текст для улучшения..."></textarea>
+      
+      <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+        <button class="btn btn-primary" onclick="improvePitch()">✨ Улучшить текст</button>
+        <button class="btn btn-ghost" onclick="generateStructure()">📋 Создать структуру</button>
+        <button class="btn btn-ghost" onclick="analyzePitch()">🔍 Анализ проекта</button>
+      </div>
+
+      <div id="ai-result" class="ai-response" style="display: none;">
+        <h3 style="margin-bottom: 16px;">Рекомендации AI</h3>
+        <div id="ai-text"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div style="max-width: 1400px; margin: 0 auto; padding: 0 2rem;">
+      <div style="text-align: center;">© St.Ups 2025</div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Конкурсы — St.Ups</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <div class="logo-img">S</div>
+        <span>St.Ups</span>
+      </a>
+      <div class="nav-links">
+        <a href="competitions.html" class="active">Конкурсы</a>
+        <a href="ai-mentor.html">AI Mentor</a>
+        <a href="dashboard.html">Личный кабинет</a>
+        <a href="projects.html">Проекты</a>
+      </div>
+      <a href="create-project.html" class="btn btn-primary">Создать проект</a>
+    </div>
+  </nav>
+
+  <section class="section">
+    <div class="section-header">
+      <h2>Актуальные конкурсы</h2>
+      <div class="filters">
+        <input type="search" class="filter-input" placeholder="Поиск по названию..." id="search-contests">
+        <select class="filter-input" id="filter-type">
+          <option value="">Все типы</option>
+          <option value="hackathon">Хакатон</option>
+          <option value="grant">Грант</option>
+          <option value="pitch">Питч</option>
+        </select>
+        <button class="btn btn-ghost" onclick="clearFilters()">Очистить</button>
+      </div>
+    </div>
+
+    <div class="cards-grid" id="contests-grid">
+      <div class="card">
+        <h3>Startup Challenge 2025</h3>
+        <p>Крупнейший конкурс стартапов с грантом до 2 000 000 ₸ для победителей. Открыт для всех направлений.</p>
+        <div class="card-meta">
+          <span class="tag">Грант</span> · Оффлайн · Дедлайн: 01.02.2026
+        </div>
+        <div class="card-actions">
+          <button class="btn btn-ghost">Подробнее</button>
+          <button class="btn btn-primary">Подать заявку</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>AI Innovation Grant</h3>
+        <p>Международный грант для проектов на базе искусственного интеллекта. Финансирование до $10,000.</p>
+        <div class="card-meta">
+          <span class="tag">Грант</span> · Онлайн · Дедлайн: 10.01.2026
+        </div>
+        <div class="card-actions">
+          <button class="btn btn-ghost">Подробнее</button>
+          <button class="btn btn-primary">Подать заявку</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Student Hackathon</h3>
+        <p>48-часовой хакатон для студентов. Создайте прототип и выиграйте призы от спонсоров.</p>
+        <div class="card-meta">
+          <span class="tag">Хакатон</span> · Гибрид · Дедлайн: 20.12.2025
+        </div>
+        <div class="card-actions">
+          <button class="btn btn-ghost">Подробнее</button>
+          <button class="btn btn-primary">Подать заявку</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>GreenTech Pitch</h3>
+        <p>Питч-сессия для экологичных технологий. Презентуйте проект инвесторам и экспертам.</p>
+        <div class="card-meta">
+          <span class="tag">Питч</span> · Оффлайн · Дедлайн: 05.03.2026
+        </div>
+        <div class="card-actions">
+          <button class="btn btn-ghost">Подробнее</button>
+          <button class="btn btn-primary">Подать заявку</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div style="max-width: 1400px; margin: 0 auto; padding: 0 2rem;">
+      <div style="text-align: center;">© St.Ups 2025</div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

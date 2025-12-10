@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Личный кабинет — St.Ups</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <div class="logo-img">S</div>
+        <span>St.Ups</span>
+      </a>
+      <div class="nav-links">
+        <a href="competitions.html">Конкурсы</a>
+        <a href="ai-mentor.html">AI Mentor</a>
+        <a href="dashboard.html" class="active">Личный кабинет</a>
+        <a href="projects.html">Проекты</a>
+      </div>
+      <a href="create-project.html" class="btn btn-primary">Создать проект</a>
+    </div>
+  </nav>
+
+  <section class="section">
+    <h1>Личный кабинет</h1>
+    <div class="dashboard-grid">
+      <div class="card profile-card">
+        <div class="avatar">MB</div>
+        <h3>Муратбек Береке</h3>
+        <p style="color: var(--text-muted); font-size: 14px;">Frontend Developer</p>
+        <div style="display: flex; gap: 8px; justify-content: center; margin: 16px 0;">
+          <span class="tag">245 очков</span>
+          <span class="tag">5 конкурсов</span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 20px;">
+          <button class="btn btn-ghost">Редактировать профиль</button>
+          <a href="create-project.html" class="btn btn-primary" style="text-align: center; text-decoration: none;">Создать проект</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 style="margin-bottom: 24px;">Недавняя активность</h3>
+        <div style="display: flex; flex-direction: column; gap: 16px;">
+          <div style="padding: 16px; background: rgba(255,255,255,0.03); border-radius: 12px;">
+            <p style="font-size: 14px;">Вы подали проект "Tech Future" на Startup Challenge</p>
+            <p style="color: var(--text-muted); font-size: 13px; margin-top: 8px;">07.12.2025</p>
+          </div>
+          <div style="padding: 16px; background: rgba(255,255,255,0.03); border-radius: 12px;">
+            <p style="font-size: 14px;">AI Mentor помог улучшить описание "AI Mentor"</p>
+            <p style="color: var(--text-muted); font-size: 13px; margin-top: 8px;">08.12.2025</p>
+          </div>
+          <div style="padding: 16px; background: rgba(255,255,255,0.03); border-radius: 12px;">
+            <p style="font-size: 14px;">Вы получили 10 баллов за проект</p>
+            <p style="color: var(--text-muted); font-size: 13px; margin-top: 8px;">09.12.2025</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 style="margin-bottom: 24px;">Статистика</h3>
+        <div class="stats-grid">
+          <div class="stat">
+            <div class="stat-value">12</div>
+            <div class="stat-label">Проектов</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value">245</div>
+            <div class="stat-label">Очков</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value">4</div>
+            <div class="stat-label">Конкурсов</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div style="max-width: 1400px; margin: 0 auto; padding: 0 2rem;">
+      <div style="text-align: center;">© St.Ups 2025</div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

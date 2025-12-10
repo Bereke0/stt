@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мои проекты — St.Ups</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <div class="logo-img">S</div>
+        <span>St.Ups</span>
+      </a>
+      <div class="nav-links">
+        <a href="competitions.html">Конкурсы</a>
+        <a href="ai-mentor.html">AI Mentor</a>
+        <a href="dashboard.html">Личный кабинет</a>
+        <a href="projects.html" class="active">Проекты</a>
+      </div>
+      <a href="create-project.html" class="btn btn-primary">Создать проект</a>
+    </div>
+  </nav>
+
+  <section class="section">
+    <div class="section-header">
+      <h2>Мои проекты</h2>
+      <div class="filters">
+        <input type="search" class="filter-input" placeholder="Поиск проектов..." id="search-projects">
+        <a href="create-project.html" class="btn btn-primary">+ Создать проект</a>
+      </div>
+    </div>
+
+    <div class="cards-grid">
+      <div class="card">
+        <h3>EcoSort AI</h3>
+        <p>ИИ-система сортировки мусора, которая помогает городам перерабатывать отходы быстрее и эффективнее.</p>
+        <div class="card-meta">
+          <span class="tag">В разработке</span>
+        </div>
+        <div class="card-actions">
+          <button class="btn btn-ghost">Редактировать</button>
+          <button class="btn btn-primary">Подать на конкурс</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>SkillBoost</h3>
+        <p>Образовательная платформа с персонализированными треками обучения для студентов.</p>
+        <div class="card-meta">
+          <span class="tag">Отправлен на конкурс</span>
+        </div>
+        <div class="card-actions">
+          <button class="btn btn-ghost">Редактировать</button>
+          <button class="btn btn-primary">Подробнее</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>HealthLab</h3>
+        <p>Система домашней медицинской диагностики на основе AI и IoT устройств.</p>
+        <div class="card-meta">
+          <span class="tag">Опубликован</span>
+        </div>
+        <div class="card-actions">
+          <button class="btn btn-ghost">Редактировать</button>
+          <button class="btn btn-primary">Подробнее</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div style="max-width: 1400px; margin: 0 auto; padding: 0 2rem;">
+      <div style="text-align: center;">© St.Ups 2025</div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

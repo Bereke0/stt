@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Мои проекты — St.Ups</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="app">
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <div class="brand">St.<span>Ups</span></div>
+      <nav class="nav-links">
+        <a href="dashboard.html">ЛК</a>
+        <a href="project-list.html" class="active">Проекты</a>
+        <a href="competitions.html">Конкурсы</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="project-create.html" class="btn btn-primary">+ Создать</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="container section">
+      <div class="section-head">
+        <h1>Мои проекты</h1>
+        <div class="project-controls">
+          <input id="projects-search" placeholder="Поиск по проектам..." />
+          <button id="clear-projects" class="btn btn-outline">Очистить мои проекты</button>
+        </div>
+      </div>
+
+      <div id="projectsGrid" class="project-grid">
+        <!-- демо-проекты -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">© St.Ups</footer>
+
+  <script>
+    const demoProjects = [
+      { id:1, title:"EcoSort AI", desc:"ИИ-система сортировки мусора", status:"В разработке" },
+      { id:2, title:"SkillBoost", desc:"Образовательная платформа", status:"Отправлен на конкурс" },
+      { id:3, title:"HealthLab", desc:"Домашняя диагностика", status:"Опубликован" }
+    ];
+  </script>
+
+  <script src="app.js"></script>
+</body>
+</html>
